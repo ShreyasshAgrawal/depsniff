@@ -4,8 +4,8 @@ Fast dependency scanner and vulnerability detector for software projects.
 
 ## Features
 
-- ✅ Scans package.json, go.mod, requirements.txt
-- ✅ Detects vulnerabilities using GitHub Advisory Database
+- ✅ Scans package.json (dependencies + devDependencies)
+- ✅ Detects vulnerabilities using OSV API
 - ✅ Fast concurrent scanning with goroutines
 - ✅ Color-coded CLI output
 
@@ -20,6 +20,7 @@ go build -o depsniff
 ```bash
 ./depsniff scan package.json
 ```
+Only `package.json` is supported currently.
 
 ## Example Output
 ```
@@ -36,7 +37,7 @@ Scanned 11 dependencies in 0.87s
 ## Tech Stack
 
 - Go 1.21+
-- GitHub Advisory Database API
+- OSV API (`api.osv.dev`)
 
 ## Roadmap
 
