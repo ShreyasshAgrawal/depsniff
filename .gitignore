@@ -1,0 +1,41 @@
+# Binaries
+depsniff
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+*.out
+
+# Dependency directories
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+uploads/
+temp/
+tmp/
+
+# Database files
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Parser cache
+.cph/
